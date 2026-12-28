@@ -4,7 +4,7 @@ First-year physics exploration of two-qubit entanglement-assisted interference a
 
 ## Design & Scope
 - **Workflow:** Physics framing, circuit structure, and viva notes were worked out on paper first; AI was used as a tutor and for syntax/debugging support.
-- **Scope:** Pedagogical simulation of joint two-qubit measurement fringes and surrogate fitting; not a calibrated spectrometer or fault-tolerant hardware benchmark.
+- **Scope:** Pedagogical simulation of joint two-qubit measurement fringes; not a calibrated spectrometer or fault-tolerant hardware benchmark.
 
 ## Physics & Model Summary
 - **Larmor scale:** Uses the gyromagnetic relation $\gamma = \frac{qg}{2m}$ and Larmor frequency scale $\omega = \gamma B_0$ (noting sign conventions separately when comparing against lab frames).
