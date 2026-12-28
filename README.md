@@ -11,7 +11,7 @@ First-year physics exploration of two-qubit entanglement-assisted interference a
 - **Why 2 qubits:** Moves from a 2D single-qubit state to a 4D joint Hilbert space (`00`, `01`, `10`, `11`) via `H` + `CX`, allowing a local `RGate` + `HGate` on qubit 1 to modulate interference across all four outcome probabilities.
 - **Hybrid QNN:** Generates target probability distributions over swept angles using `StatevectorSampler` shots and fits them with a `TorchConnector(SamplerQNN)` model.
 
-![2x2 probability fit](download/download.png)
+![2x2 probability fit](download.png)
 ## Limitations & Caveats
 - Parameter conventions in the prototype mix angular/sweep scaling—verify units and shot-noise variance (`~1/sqrt(N)`) before claiming quantitative agreement.
 - Hardware noise on real two-qubit devices generally exceeds a simple 2x multiplier single-qubit error due to two-qubit gate infidelities, crosstalk, and readout error.
