@@ -19,5 +19,5 @@ First-year physics exploration of two-qubit entanglement-assisted interference a
 - Hardware noise on real two-qubit devices generally exceeds a simple 2x multiplier single-qubit error due to two-qubit gate infidelities, crosstalk, and readout error.
 
 ## Future Work
-- Train an inverse model to infer the applied magnetic field $B$ directly from measured probability curves/waveforms.
+- Train an inverse model to infer the applied magnetic field B directly from measured probability curves/waveforms.
 - Add convergence checks across shot counts and compare against noiseless analytical expectations.
